@@ -1429,7 +1429,7 @@ Kode ini digunakan untuk menguji seluruh fungsi pada multilist.cpp. Program memb
 
 ##### Output 1
 
-![Screenshot Output Unguided]()
+![Screenshot Output Unguided](https://github.com/imrtn/Modul-13-Struktur-Data/blob/4a121a67cff778fc9544c8e0f860c94f1dc4311a/Modul%2013/Output/outputsatu.png)
 
 ### 2. Buatlah ADT Multi Linked list sebagai berikut di dalam file “circularlist.h”:
 
@@ -1722,7 +1722,7 @@ Kode ini menguji implementasi ADT pada circularlist.cpp. Fungsi createData (dise
 
 ##### Output 2
 
-![Screenshot Output Unguided]()
+![Screenshot Output Unguided](https://github.com/imrtn/Modul-13-Struktur-Data/blob/4a121a67cff778fc9544c8e0f860c94f1dc4311a/Modul%2013/Output/outpputdua.png)
 
 
 
